@@ -5,6 +5,54 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>HTML CSS Basic Tutorial</title>
+
+<style>
+    /* tag selector*/
+    body {
+        font-family: "Arial", "sans-serif";
+        background-color:#eaf6ff;
+    }
+
+    header {
+        background-color: #1d1b1b;
+        color: #fff;
+        
+        padding: 20px;
+
+        text-align: center;
+        font-size: 32px;
+    }
+    nav {
+        background-color: #7e7e7e;
+        padding: 10px;
+
+        text-align: center;
+    }
+    a {
+         color: #fff;
+        text-decoration: none;
+        margin: 0 15px;
+    }
+
+    footer {
+        background-color: black;
+        color: white;
+        text-align: center;
+        padding: 30px; 
+    }
+    /* Class Selector */
+    .container {
+         color: #333;
+    }
+
+    #fn {
+       color: #ff0000; 
+    }
+</style>
+
+    <link rel="stylesheet" href="3-2_table-style.css">
+    <link rel="stylesheet" href="3-3_form-style.css">
+
 </head>
 
 <body>
@@ -19,13 +67,13 @@
         <a href="#">Contact</a>
     </nav>
 
-    <main>
+    <main class="container">
         <form>
             <h3>Registration Form</h3>
             <p>Please fill in this form to register:</p>
             <hr>
             <label> First Name</label>
-            <input type="text" placeholder="Enter First Name" name="first name" required><br>
+            <input type="text" id="fn" placeholder="Enter First Name" name="first name" required><br>
             <label>Last Name</label>
             <input type="text" placeholder="Enter Last Name" name="lastName" required /><br>
             <label for="email"><b>Email</b></label>
@@ -61,8 +109,8 @@
                     <td>Elnaz</td>
                     <td>Azizi</td>
                     <td>
-                        <button type="submit">Edit</button>
-                        <button type="submit">delete</button>
+                        <button class="edit-btn" type="submit">Edit</button>
+                        <button class="delete-btn" type="submit">delete</button>
                     </td>
                 </tr>
                 <tr>
@@ -70,8 +118,8 @@
                     <td>Mehrdad</td>
                     <td>Javan</td>
                     <td>
-                        <button type="submit">Edit</button>
-                        <button type="submit">delete</button>
+                        <button class="edit-btn" type="submit">Edit</button>
+                        <button class="delete-btn" type="submit">delete</button>
                     </td>
                 </tr>
             </tbody>
@@ -81,6 +129,7 @@
 
     <footer>
         Copyright &copy; 2023 Lexicon
+        
     </footer>
 
 </body>
